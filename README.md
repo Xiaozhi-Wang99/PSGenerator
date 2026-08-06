@@ -64,7 +64,7 @@ pip install rdkit==2024.3.5
 pip install PyQt5==5.15.11
 
 ```
-**Note**: All pre-trained model weights should be downloaded from https://zenodo.org/records/19658106 and placed in model_path/ as provided in the repository structure.
+**Note**: All pre-trained model weights should be downloaded from https://zenodo.org/records/21825807 and placed in model_path/ as provided in the repository structure.
 
 
 ## 🚀 Quick Start
